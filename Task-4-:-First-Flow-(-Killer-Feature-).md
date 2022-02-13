@@ -37,7 +37,7 @@
 ## Deployment
 
 
-  ```[Book2Hand](https://book2hand-2b910.web.app/)```
+  [Book2Hand](https://book2hand-2b910.web.app/)
 * * *
 ### Firebase Hosting
 ![firebase logo](https://miro.medium.com/max/1200/1*5n0uJ3CTF8MiKJJhNkNJMA.png)
