@@ -15,4 +15,7 @@
 ผู้ขายสามารถทำการลบหรือแก้ไขข้อมูลของหนังสือเล่มที่เลือกได้
 
 ## UI Flow
-![UIEditBook](https://cdn.discordapp.com/attachments/936973271646220378/936987384313163866/unknown.png)
+### Manage Book Page
+![managebook](https://cdn.discordapp.com/attachments/941337231975673876/942434216539480115/unknown.png)
+
+หน้า
