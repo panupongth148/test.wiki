@@ -37,8 +37,8 @@
 ## Deployment
 
 ### Firebase Hosting
-  [Book2Hand](https://book2hand-2b910.web.app/)
-hr
+  ```[Book2Hand](https://book2hand-2b910.web.app/)```
+
 ![firebase logo](https://miro.medium.com/max/1200/1*5n0uJ3CTF8MiKJJhNkNJMA.png)
     Firebase Hosting เป็นบริการ Web Hosting ที่ให้พื้นที่ฟรี 10GB และ data transfer 10GB ต่อเดือน รองรับการพัฒนาเว็บไซต์ทั้งแบบ Static และ Dynamic ซึ่งมีจุดเด่นที่ความรวดเร็ว ปลอดภัย และเชื่อถือได้
 **ข้อดี ของ firebase hosting **
