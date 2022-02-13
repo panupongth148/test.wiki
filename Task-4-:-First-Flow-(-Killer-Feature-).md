@@ -33,3 +33,17 @@
 ![addbook](https://cdn.discordapp.com/attachments/941337231975673876/942445374327631882/unknown.png)
 * เมื่อผู้ใช้กดเพิ่มสินค้านั้นก็จะมายังหน้านี้จะเป็น input ข้อมูลหนังสือ ได้แก่ ชื่อหนังสือ รายละเอียดหนังสือ ชนิดหนังสือ หมวดหมู่หนังสือ ราคาหนังสือ และรูปภาพ
 * เมื่อใส่ข้อมูลเสร็จสิ้น
+
+## Deployment
+
+### Firebase Hosting
+
+* [Book2Hand](https://book2hand-2b910.web.app/)
+
+Firebase Hosting เป็นบริการ Web Hosting ที่ให้พื้นที่ฟรี 10GB และ data transfer 10GB ต่อเดือน รองรับการพัฒนาเว็บไซต์ทั้งแบบ Static และ Dynamic ซึ่งมีจุดเด่นที่ความรวดเร็ว ปลอดภัย และเชื่อถือได้
+**ข้อดี ของ firebase hosting **
+ * ผู้ใช้สามารถเข้าถึง Content ได้รวดเร็ว
+* Firebase Hosting ให้ SSL มาพร้อมใช้งาน ไม่ต้องตั้งค่าอะไรทั้งนั้น และฟรี
+* จะทำเว็บที่เป็น Static หรือ Dynamic  ก็ได้
+*  เชื่อมต่อบริการอื่นๆใน Firebase ได้
+* customer domain
