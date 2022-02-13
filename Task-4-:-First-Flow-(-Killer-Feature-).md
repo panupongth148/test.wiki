@@ -15,6 +15,9 @@
 ผู้ขายสามารถทำการลบหรือแก้ไขข้อมูลของหนังสือเล่มที่เลือกได้
 
 ## UI Flow
+### Home Page
+![home](https://cdn.discordapp.com/attachments/941337231975673876/942438179347238962/unknown.png)
+* เมื่อผู้ใช้เข้ามาหน้าหลักนั้นจะมีรูปโชว์ในที่นี้ได้เอาใช้จำลองโปรโมชั่น และจะมีปุ่มสมัคร account กับ login อยู่ด้านขวาบน
 ### Manage Book Page
 ![managebook](https://cdn.discordapp.com/attachments/941337231975673876/942434216539480115/unknown.png)
 
